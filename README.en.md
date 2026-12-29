@@ -1,6 +1,6 @@
 # Mildoc Enterprise Knowledge Base: An Event-Driven RAG System on Milvus and Object Storage
 
-**English** | [中文](README.zh-CN.md)
+**English** | [中文](README.md)
 
 ## Overview
 
