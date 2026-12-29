@@ -1,6 +1,6 @@
 # Mildoc 企业知识库：基于 Milvus 与对象存储事件驱动的 RAG 系统
 
-[English](README.md) | **中文**
+[English](README.en.md) | **中文**
 
 ## 项目概述
 
